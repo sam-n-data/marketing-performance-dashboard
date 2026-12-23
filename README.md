@@ -1,3 +1,4 @@
+<img width="1256" height="807" alt="dashboard_preview" src="https://github.com/user-attachments/assets/c83a8aa6-9fcc-4520-a0e4-1f29eefa75ae" />
 # Multi-Channel Marketing Performance Dashboard
 
 An end-to-end digital marketing analytics project built with **Python (Jupyter Notebook)** for synthetic data generation and **Looker Studio** for interactive visualization.
